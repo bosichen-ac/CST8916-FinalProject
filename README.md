@@ -22,7 +22,6 @@ The system simulates IoT sensors, processes streaming data using Azure services,
 
 [YouTube Link](https://youtube.com/your-video-link)
 
-
 ## 5. Scenario Overview
 
 ### Problem Statement
@@ -207,16 +206,12 @@ Detailed instructions available in each repository.
 - Cause: No refresh logic
 - Solution: Implemented polling every 30 seconds
 
----
-
 ## 11. AI Tools Used
 
 - **Tool:** ChatGPT
 - **Purpose:** Debugging and documentation
 - **Extent:** Assisted with implementation and explanations
 - All code was reviewed and understood before use
-
----
 
 ## 12. References
 
