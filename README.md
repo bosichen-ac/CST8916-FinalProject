@@ -20,7 +20,7 @@ The system simulates IoT sensors, processes streaming data using Azure services,
 
 ## 4. Video Demonstration
 
-[YouTube Link](https://youtube.com/your-video-link)
+Video Demo: [YouTube Link](https://youtu.be/QjG3ap2i5FE)
 
 ## 5. Scenario Overview
 
